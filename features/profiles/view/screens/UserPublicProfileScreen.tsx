@@ -4,6 +4,7 @@ import { usePublicProfile } from '../../viewmodel/usePublicProfile';
 import { Avatar } from '../components/Avatar';
 import { RatingStars } from '../components/RatingStars';
 import { ReviewItem } from '../components/ReviewItem';
+import { ContactCard } from '../components/ContactCard';
 
 export default function UserPublicProfileScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -27,11 +28,7 @@ export default function UserPublicProfileScreen() {
         </View>
       </View>
 
-      <View className="gap-1 rounded-xl border border-border bg-card p-4">
-        <Text className="font-bold text-text">Contact</Text>
-        <Text className="text-muted">Phone: {user.phone}</Text>
-        <Text className="text-muted">Email: {user.email}</Text>
-      </View>
+      <ContactCard name={user.name} phone={user.phone} email={user.email} />
 
       <Text className="text-lg font-bold text-primary">Reviews from advertisers</Text>
       {reviews.length === 0 && <Text className="text-muted">No reviews yet.</Text>}

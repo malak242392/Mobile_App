@@ -2,7 +2,6 @@ import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { colors } from '@/shared/theme';
 
-// Bottom tabs (Lab 4, Task 5.2)
 const ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   index: 'home-outline',
   post: 'add-circle-outline',
@@ -18,7 +17,7 @@ export default function TabsLayout() {
         tabBarActiveTintColor: colors.primary,
         headerStyle: { backgroundColor: colors.primary },
         headerTintColor: '#FFFFFF',
-        tabBarIcon: ({ color, size }) => <Ionicons name={ICONS[route.name]} color={color} size={size} />,
+        tabBarIcon: ({ color, size }) => <Ionicons name={ICONS[route.name]} color={color as string} size={size} />,
       })}
     >
       <Tabs.Screen name="index" options={{ title: 'Home' }} />

@@ -124,3 +124,6 @@ web-build/
 expo-env.d.ts
 .env*.local
 *.log
+
+# local secrets (Lab 3, Part 5): commit .env.example, never .env
+.env

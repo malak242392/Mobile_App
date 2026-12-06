@@ -1,4 +1,5 @@
-import { Pressable, Text, View } from 'react-native';
+import { useState } from 'react';
+import { Image, Pressable, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Property } from '../../model/types';
 import { colors } from '@/shared/theme';
@@ -11,6 +12,10 @@ type Props = {
 };
 
 export function PropertyCard({ property, onPress, favourite, onToggle }: Props) {
+  // if the photo file is gone, show the emoji instead of an empty box
+  const [photoFailed, setPhotoFailed] = useState(false);
+  const showPhoto = property.photoUri && !photoFailed;
+
   const place = property.compound !== '' ? `${property.compound}, ${property.location}` : property.location;
   const price = `EGP ${property.price.toLocaleString()}${property.type === 'rent' ? ' / month' : ''}`;
 
@@ -21,8 +26,17 @@ export function PropertyCard({ property, onPress, favourite, onToggle }: Props) 
       accessibilityRole="button"
       accessibilityLabel={`${property.title}, ${place}, ${price}`}
     >
-      <View className="h-16 w-16 items-center justify-center rounded-xl bg-secondary">
-        <Text className="text-3xl">{property.emoji}</Text>
+      <View className="h-16 w-16 items-center justify-center overflow-hidden rounded-xl bg-secondary">
+        {showPhoto ? (
+          <Image
+            source={{ uri: property.photoUri }}
+            className="h-16 w-16"
+            onError={() => setPhotoFailed(true)}
+            accessibilityLabel={`Photo of ${property.title}`}
+          />
+        ) : (
+          <Text className="text-3xl">{property.emoji}</Text>
+        )}
       </View>
 
       <View className="flex-1">

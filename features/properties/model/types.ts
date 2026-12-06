@@ -6,7 +6,7 @@ export type Property = {
   title: string;
   emoji: string;
   location: string;
-  compound: string; 
+  compound: string;
   address: string;
   mapsLink: string;
   price: number;
@@ -14,4 +14,5 @@ export type Property = {
   area: number;
   description: string;
   advertiserId: string;
+  photoUri?: string; // a photo taken with the camera (optional)
 };

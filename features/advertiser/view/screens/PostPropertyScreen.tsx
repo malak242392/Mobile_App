@@ -1,17 +1,23 @@
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Image, Pressable, ScrollView, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { Button } from '@/shared/components/Button';
 import { FormField } from '../components/FormField';
+import { CameraModal } from '../components/CameraModal';
 import { MIN_DESCRIPTION, usePostPropertyForm } from '../../viewmodel/usePostPropertyForm';
+import { usePropertyPhoto } from '../../viewmodel/usePropertyPhoto';
 
 // Post Property. Form + validation like Lab 2, Task 11.5:
 // controlled inputs, red error message, and the invalid field gets focus.
 export default function PostPropertyScreen() {
-  const { values, setField, error, refs, save } = usePostPropertyForm();
+  const { values, setField, error, saveError, refs, save } = usePostPropertyForm();
+  const photo = usePropertyPhoto();
 
   function handlePost() {
     // on success the property is in the store, so go back to see it in My Listings
-    if (save()) router.push('/advertiser');
+    if (save(photo.photoUri)) {
+      photo.removePhoto();
+      router.push('/advertiser');
+    }
   }
 
   return (
@@ -139,7 +145,35 @@ export default function PostPropertyScreen() {
         {values.description.trim().length} / {MIN_DESCRIPTION} characters minimum
       </Text>
 
+      <Text className="text-sm font-semibold text-text">Photo (optional)</Text>
+      {photo.photoUri ? (
+        <View className="flex-row items-center gap-3">
+          <Image source={{ uri: photo.photoUri }} className="h-24 w-24 rounded-xl" accessibilityLabel="Property photo" />
+          <View className="flex-1 gap-2">
+            <Button title="Retake photo" onPress={photo.openCamera} />
+            <Button title="Remove photo" variant="danger" onPress={photo.removePhoto} />
+          </View>
+        </View>
+      ) : (
+        <Button title="Take a photo" onPress={photo.openCamera} />
+      )}
+
+      <CameraModal
+        visible={photo.open}
+        permission={photo.permission}
+        requestPermission={photo.requestPermission}
+        cameraRef={photo.cameraRef}
+        facing={photo.facing}
+        taking={photo.taking}
+        error={photo.error}
+        onTake={photo.takePhoto}
+        onFlip={photo.flip}
+        onClose={photo.closeCamera}
+        onCameraError={photo.showCameraError}
+      />
+
       {error && <Text className="text-danger">{error.message}</Text>}
+      {saveError && <Text className="text-danger">{saveError}</Text>}
 
       <View className="mb-6 mt-1">
         <Button title="Post property" onPress={handlePost} />

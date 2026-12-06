@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
-import { usePropertiesStore } from './store';
-import { ListingType } from './types';
-import { useFavouritesStore } from '@/features/favourites/store';
+import { usePropertiesStore } from '../model/store';
+import { ListingType } from '../model/types';
+import { useFavouritesStore } from '@/features/favourites/model/store';
 
 export function usePropertyList(type?: ListingType) {
   const properties = usePropertiesStore((s) => s.properties);

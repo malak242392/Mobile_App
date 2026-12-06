@@ -1,10 +1,10 @@
 import { ScrollView, Text, View } from 'react-native';
 import { Stack, useLocalSearchParams } from 'expo-router';
-import { usePublicProfile } from '../usePublicProfile';
+import { usePublicProfile } from '../../viewmodel/usePublicProfile';
 import { Avatar } from '../components/Avatar';
 import { RatingStars } from '../components/RatingStars';
 import { ReviewItem } from '../components/ReviewItem';
-import { PropertyCard } from '@/features/properties/components/PropertyCard';
+import { PropertyCard } from '@/features/properties/view/components/PropertyCard';
 
 export default function AdvertiserPublicProfileScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

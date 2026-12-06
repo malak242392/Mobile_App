@@ -3,10 +3,10 @@ import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { Button } from '@/shared/components/Button';
 import { colors } from '@/shared/theme';
-import { PropertyCard } from '@/features/properties/components/PropertyCard';
-import { Property } from '@/features/properties/types';
-import { Avatar } from '@/features/profiles/components/Avatar';
-import { useMyListings } from '../useMyListings';
+import { PropertyCard } from '@/features/properties/view/components/PropertyCard';
+import { Property } from '@/features/properties/model/types';
+import { Avatar } from '@/features/profiles/view/components/Avatar';
+import { useMyListings } from '../../viewmodel/useMyListings';
 
 function confirmRemove(property: Property, onConfirm: () => void) {
   const message = `Remove "${property.title}" from your listings?`;

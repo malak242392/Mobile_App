@@ -1,2 +1,2 @@
-import UserProfileScreen from '@/features/profiles/screens/UserProfileScreen';
+import UserProfileScreen from '@/features/profiles/view/screens/UserProfileScreen';
 export default UserProfileScreen;

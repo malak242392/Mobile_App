@@ -1,5 +1,5 @@
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
-import { useUserProfileForm } from '../useUserProfileForm';
+import { useUserProfileForm } from '../../viewmodel/useUserProfileForm';
 import { Avatar } from '../components/Avatar';
 
 export default function UserProfileScreen() {

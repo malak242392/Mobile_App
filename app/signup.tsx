@@ -1,2 +1,2 @@
-import SignupScreen from '@/features/auth/screens/SignupScreen';
+import SignupScreen from '@/features/auth/view/screens/SignupScreen';
 export default SignupScreen;

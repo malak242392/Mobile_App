@@ -1,2 +1,2 @@
-import LoginScreen from '@/features/auth/screens/LoginScreen';
+import LoginScreen from '@/features/auth/view/screens/LoginScreen';
 export default LoginScreen;

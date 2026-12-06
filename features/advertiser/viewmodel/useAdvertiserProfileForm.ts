@@ -1,8 +1,8 @@
 import { RefObject, useMemo, useRef, useState } from 'react';
-import { useProfilesStore } from '@/features/profiles/store';
-import { usePropertiesStore } from '@/features/properties/store';
-import { REVIEWS } from '@/features/profiles/data';
-import type { InputRef } from './components/FormField';
+import { useProfilesStore } from '@/features/profiles/model/store';
+import { usePropertiesStore } from '@/features/properties/model/store';
+import { REVIEWS } from '@/features/profiles/model/data';
+import type { InputRef } from './formTypes';
 
 
 type FieldName = 'name' | 'company' | 'phone' | 'email';

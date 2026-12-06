@@ -1,2 +1,2 @@
-import AdvertiserPublicProfileScreen from '@/features/profiles/screens/AdvertiserPublicProfileScreen';
+import AdvertiserPublicProfileScreen from '@/features/profiles/view/screens/AdvertiserPublicProfileScreen';
 export default AdvertiserPublicProfileScreen;

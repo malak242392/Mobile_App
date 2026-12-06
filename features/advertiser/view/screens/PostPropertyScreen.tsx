@@ -2,7 +2,7 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { Button } from '@/shared/components/Button';
 import { FormField } from '../components/FormField';
-import { MIN_DESCRIPTION, usePostPropertyForm } from '../usePostPropertyForm';
+import { MIN_DESCRIPTION, usePostPropertyForm } from '../../viewmodel/usePostPropertyForm';
 
 // Post Property. Form + validation like Lab 2, Task 11.5:
 // controlled inputs, red error message, and the invalid field gets focus.

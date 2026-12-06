@@ -1,2 +1,2 @@
-import MapScreen from '@/features/common/screens/MapScreen';
+import MapScreen from '@/features/common/view/screens/MapScreen';
 export default MapScreen;

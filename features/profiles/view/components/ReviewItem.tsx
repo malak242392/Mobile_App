@@ -1,5 +1,5 @@
 import { Text, View } from 'react-native';
-import { Review } from '../types';
+import { Review } from '../../model/types';
 import { RatingStars } from './RatingStars';
 
 export function ReviewItem({ review }: { review: Review }) {

@@ -1,2 +1,2 @@
-import RentScreen from '@/features/properties/screens/RentScreen';
+import RentScreen from '@/features/properties/view/screens/RentScreen';
 export default RentScreen;

@@ -1,9 +1,9 @@
-import { ComponentRef, RefObject } from 'react';
+import { RefObject } from 'react';
+import type { InputRef } from '../../viewmodel/formTypes';
 import { Text, TextInput, TextInputProps, View } from 'react-native';
 import { colors } from '@/shared/theme';
 
 
-export type InputRef = ComponentRef<typeof TextInput>;
 
 
 type Props = TextInputProps & {

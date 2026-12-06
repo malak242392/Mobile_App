@@ -1,6 +1,6 @@
 import { FlatList, Text, TextInput, View } from 'react-native';
 import { router } from 'expo-router';
-import { usePropertyList } from '../usePropertyList';
+import { usePropertyList } from '../../viewmodel/usePropertyList';
 import { PropertyCard } from '../components/PropertyCard';
 import { FilterChips } from '../components/FilterChips';
 import { Button } from '@/shared/components/Button';

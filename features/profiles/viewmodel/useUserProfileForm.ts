@@ -1,6 +1,6 @@
 import { useRef, useState, type ComponentRef } from 'react';
 import { TextInput } from 'react-native';
-import { useProfilesStore } from './store';
+import { useProfilesStore } from '../model/store';
 
 export function useUserProfileForm() {
   const currentUser = useProfilesStore((s) => s.currentUser);

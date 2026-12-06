@@ -1,2 +1,2 @@
-import SettingsScreen from '@/features/common/screens/SettingsScreen';
+import SettingsScreen from '@/features/common/view/screens/SettingsScreen';
 export default SettingsScreen;

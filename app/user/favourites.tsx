@@ -1,2 +1,2 @@
-import FavouritesScreen from '@/features/favourites/screens/FavouritesScreen';
+import FavouritesScreen from '@/features/favourites/view/screens/FavouritesScreen';
 export default FavouritesScreen;

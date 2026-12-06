@@ -1,10 +1,10 @@
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Button } from '@/shared/components/Button';
-import { Avatar } from '@/features/profiles/components/Avatar';
-import { RatingStars } from '@/features/profiles/components/RatingStars';
-import { ReviewItem } from '@/features/profiles/components/ReviewItem';
+import { Avatar } from '@/features/profiles/view/components/Avatar';
+import { RatingStars } from '@/features/profiles/view/components/RatingStars';
+import { ReviewItem } from '@/features/profiles/view/components/ReviewItem';
 import { FormField } from '../components/FormField';
-import { useAdvertiserProfileForm } from '../useAdvertiserProfileForm';
+import { useAdvertiserProfileForm } from '../../viewmodel/useAdvertiserProfileForm';
 
 
 export default function AdvertiserProfileScreen() {

@@ -1,6 +1,6 @@
 import { Pressable, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { Property } from '../types';
+import { Property } from '../../model/types';
 import { colors } from '@/shared/theme';
 
 type Props = {

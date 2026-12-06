@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
-import { usePropertiesStore } from '@/features/properties/store';
-import { useProfilesStore } from '@/features/profiles/store';
-import { USERS } from '@/features/profiles/data';
-import { INQUIRIES } from './data';
+import { usePropertiesStore } from '@/features/properties/model/store';
+import { useProfilesStore } from '@/features/profiles/model/store';
+import { USERS } from '@/features/profiles/model/data';
+import { INQUIRIES } from '../model/data';
 
 export function useMyListings() {
   // one selector per value / action, like the cart screen

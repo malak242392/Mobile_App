@@ -1,8 +1,8 @@
 import { RefObject, useRef, useState } from 'react';
-import { usePropertiesStore } from '@/features/properties/store';
-import { useProfilesStore } from '@/features/profiles/store';
-import { ListingType } from '@/features/properties/types';
-import type { InputRef } from './components/FormField';
+import { usePropertiesStore } from '@/features/properties/model/store';
+import { useProfilesStore } from '@/features/profiles/model/store';
+import { ListingType } from '@/features/properties/model/types';
+import type { InputRef } from './formTypes';
 
 // VIEWMODEL for Post Property (Member 2). Pattern: Lab 2, Task 11.5
 // (controlled inputs, validation, red error + useRef focus, new object, clear after save).

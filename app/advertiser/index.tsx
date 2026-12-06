@@ -1,2 +1,2 @@
-import AdvertiserHomeScreen from '@/features/advertiser/screens/AdvertiserHomeScreen';
+import AdvertiserHomeScreen from '@/features/advertiser/view/screens/AdvertiserHomeScreen';
 export default AdvertiserHomeScreen;

@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
-import { ADVERTISERS, REVIEWS, USERS } from './data';
-import { usePropertiesStore } from '@/features/properties/store';
+import { ADVERTISERS, REVIEWS, USERS } from '../model/data';
+import { usePropertiesStore } from '@/features/properties/model/store';
 
 export function usePublicProfile(id: string) {
   const properties = usePropertiesStore((s) => s.properties);

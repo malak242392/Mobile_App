@@ -4,6 +4,7 @@ import { usePublicProfile } from '../../viewmodel/usePublicProfile';
 import { Avatar } from '../components/Avatar';
 import { RatingStars } from '../components/RatingStars';
 import { ReviewItem } from '../components/ReviewItem';
+import { ContactCard } from '../components/ContactCard';
 import { PropertyCard } from '@/features/properties/view/components/PropertyCard';
 
 export default function AdvertiserPublicProfileScreen() {
@@ -29,11 +30,7 @@ export default function AdvertiserPublicProfileScreen() {
         </View>
       </View>
 
-      <View className="gap-1 rounded-xl border border-border bg-card p-4">
-        <Text className="font-bold text-text">Contact</Text>
-        <Text className="text-muted">Phone: {advertiser.phone}</Text>
-        <Text className="text-muted">Email: {advertiser.email}</Text>
-      </View>
+      <ContactCard name={advertiser.name} phone={advertiser.phone} email={advertiser.email} />
 
       <Text className="text-lg font-bold text-primary">
         Listings ({listings.length})
